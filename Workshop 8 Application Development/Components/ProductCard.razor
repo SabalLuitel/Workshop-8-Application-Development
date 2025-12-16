@@ -1,0 +1,15 @@
+﻿@using Wrokshop_8.Components.Models
+
+<div class="card m-2 p-2" style="width:18rem;">
+    <img src="@Product.ImageUrl" class="card-img-top" />
+    <div class="card-body">
+        <h5>@Product.Name</h5>
+        <p>Price: Rs. @Product.Price</p>
+        <p>Likes: ❤️ @Product.Likes</p>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public Product Product { get; set; }
+}

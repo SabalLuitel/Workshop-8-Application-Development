@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Workshop 8 Application Development/Workshop 8 Application Development.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
